@@ -1,6 +1,6 @@
 module github.com/driskell/log-courier
 
-go 1.21.0
+go 1.25.0
 
 require (
 	github.com/bmatcuk/doublestar/v4 v4.6.0
@@ -10,6 +10,7 @@ require (
 	github.com/hashicorp/golang-lru v0.5.4
 	github.com/maxmind/geoipupdate/v4 v4.11.1
 	github.com/oschwald/geoip2-golang v1.8.0
+	github.com/pires/go-proxyproto v0.8.0
 	github.com/ua-parser/uap-go v0.0.0-20211112212520-00c877edfe0f
 	google.golang.org/genproto v0.0.0-20230306152656-daab25adc199
 	gopkg.in/op/go-logging.v1 v1.0.0-20160211212156-b2cb9fa56473
@@ -25,10 +26,9 @@ require (
 	github.com/mitchellh/go-wordwrap v1.0.1 // indirect
 	github.com/nsf/termbox-go v1.1.1 // indirect
 	github.com/oschwald/maxminddb-golang v1.10.0 // indirect
-	github.com/pires/go-proxyproto v0.8.0 // indirect
 	github.com/rivo/uniseg v0.4.4 // indirect
 	github.com/stoewer/go-strcase v1.2.1 // indirect
 	golang.org/x/sys v0.6.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/protobuf v1.33.0 // indirect
 )
